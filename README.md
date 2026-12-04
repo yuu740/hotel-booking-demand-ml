@@ -1,0 +1,2 @@
+## Dataset Attribution
+Dataset `hotel_bookings.csv` pada repositori ini bersumber dari publikasi *Hotel Booking Demand Datasets* oleh Nuno Antonio, Ana de Almeida, dan Luis Nunes (2019), yang diakses melalui repositori Kaggle milik Jesse Mostipak. Dataset ini didistribusikan di bawah lisensi [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
